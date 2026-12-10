@@ -25,7 +25,7 @@ rustls = ["reqwest/rustls-tls"]
 
 
 [dependencies]
-actix-web = { version = "4", optional = true }
+actix-web = { version = "4", default-features = false, optional = true }
 actix-web-httpauth = { version = "0.8.0", optional = true }
 axum = { version = "0.8", optional = true }
 tokio = { version = "1.33.0", features = ["macros", "rt", "rt-multi-thread"] }
@@ -36,3 +36,6 @@ reqwest = { version = "0.11", default-features = false, features = ["json"] }
 serde = "1.0"
 serde_json = "1.0"
 base64 = "0.22.1"
+
+[dev-dependencies]
+actix-web = { version = "4", default-features = false, features = ["macros"] }
